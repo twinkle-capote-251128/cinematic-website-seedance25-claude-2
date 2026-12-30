@@ -27,3 +27,9 @@ out/
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Working files
+.footage/
+.shots/
+.stills/
+.vercel
